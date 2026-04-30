@@ -28,7 +28,9 @@ public class HomePageTest {
 	{
 		HomePage hp = new HomePage(driver);
 		hp.clickAddCart();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		hp.clickCartImg();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		hp.checkout();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 
