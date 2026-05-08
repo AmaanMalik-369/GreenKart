@@ -1,31 +1,20 @@
-package com.aman.automation.greenkart;
+package tests;
 
 import java.time.Duration;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.chrome.ChromeDriver;
-import org.testng.annotations.BeforeTest;
+import pages.HomePage;  
+import pages.PlaceOrderPage;  
+import pages.ChooseCountryPage;  
 import org.testng.annotations.Test;
 
-import io.github.bonigarcia.wdm.WebDriverManager;
+import base.BaseTest;
 
-public class HomePageTest {
+public class OrderPlacedTest extends BaseTest {
 
-	WebDriver driver;
-	
-	@BeforeTest
-	void Setup()
-	{
-		WebDriverManager.chromedriver().setup();
-		driver = new ChromeDriver();
-		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-		driver.get("https://rahulshettyacademy.com/seleniumPractise/#/");
-		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-	}
-	
 	
 	@Test
 	void checkout()
 	{
+		//For adding to cart
 		HomePage hp = new HomePage(driver);
 		hp.clickAddCart();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
@@ -38,7 +27,7 @@ public class HomePageTest {
 		Pop.clickOnButton();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 
-		ChooseCountry cc = new ChooseCountry(driver);
+		ChooseCountryPage cc = new ChooseCountryPage(driver);
 		cc.selectCountry();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		cc.clickCheckbox();

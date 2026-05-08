@@ -1,14 +1,14 @@
-package com.aman.automation.greenkart;
+package pages;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 //import org.openqa.selenium.remote.RemoteWebDriver;
 
-public class ChooseCountry {
+public class ChooseCountryPage {
 	
 	WebDriver driver;
 	
-	ChooseCountry(WebDriver driver)
+	public ChooseCountryPage(WebDriver driver)
 	{
 		this.driver = driver;
 	}
@@ -17,17 +17,17 @@ public class ChooseCountry {
 	By checkbox = By.xpath("//input[@type='checkbox']");
 
 
-void selectCountry()
+	public void selectCountry()
 {
 	driver.findElement(country_name).click();
 }
 
-void clickCheckbox()
+	public void clickCheckbox()
 {
 	driver.findElement(checkbox).click();
 }
 
-void clickProceed()
+	public void clickProceed()
 {
 	driver.findElement(Proceed).click();
 

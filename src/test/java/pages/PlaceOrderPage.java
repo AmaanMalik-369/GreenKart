@@ -1,4 +1,4 @@
-package com.aman.automation.greenkart;
+package pages;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
@@ -8,7 +8,7 @@ public class PlaceOrderPage {
 	
 	WebDriver driver;
 	
-	PlaceOrderPage(WebDriver driver)
+	public PlaceOrderPage(WebDriver driver)
 	{
 		
 		this.driver =driver;
@@ -18,7 +18,7 @@ public class PlaceOrderPage {
 	By Place_Order_Btn = By.xpath("//button[text()='Place Order']");
 	
 	
-	void clickOnButton()
+	public void clickOnButton()
 	{
 		driver.findElement(Place_Order_Btn).click();
 		
