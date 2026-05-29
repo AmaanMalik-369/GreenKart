@@ -5,17 +5,20 @@ import org.testng.annotations.Test;
 
 public class MouseActionsTest extends BaseTest {
 	
-
+	HomePage hp = new HomePage(driver);
 	
 	@Test
 	void scrollPage()
 	{
-	HomePage hp = new HomePage(driver);
 	//hp.scroll();
 	//hp.scrollMultipleTimes(2);
-	hp.scrollSpecEle();
+	//hp.scrollSpecEle();
+	
 	}
 	
-	
+	void GameTitle ()
+	{
+		//hp.testPageTitle();
+		hp.testPageTitleSA();
 }
-
+}
